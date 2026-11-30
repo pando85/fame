@@ -19,9 +19,9 @@
     "test": "node --test scripts/*.test.mjs"
   },
   "dependencies": {
-    "@capacitor/android": "^8.1.0",
-    "@capacitor/cli": "^8.1.0",
-    "@capacitor/core": "^8.1.0",
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/cli": "^9.0.0",
+    "@capacitor/core": "^9.0.0",
     "@capacitor/network": "^8.0.1",
     "@capacitor/status-bar": "^8.0.1",
     "@docusaurus/core": "^3.10.0",
@@ -50,7 +50,7 @@
     ]
   },
   "engines": {
-    "node": ">=16.14"
+    "node": ">=24.0.0"
   },
   "resolutions": {
     "webpackbar": "^7.0.0"

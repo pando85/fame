@@ -50,7 +50,7 @@
     ]
   },
   "engines": {
-    "node": ">=16.14"
+    "node": ">=24.0.0"
   },
   "resolutions": {
     "webpackbar": "^7.0.0"

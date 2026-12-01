@@ -22,7 +22,7 @@
     "@capacitor/android": "^8.1.0",
     "@capacitor/cli": "^8.1.0",
     "@capacitor/core": "^8.1.0",
-    "@capacitor/network": "^8.0.1",
+    "@capacitor/network": "^9.0.0",
     "@capacitor/status-bar": "^8.0.1",
     "@docusaurus/core": "^3.10.0",
     "@docusaurus/plugin-pwa": "^3.10.0",

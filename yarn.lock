@@ -1136,9 +1136,9 @@
   integrity sha512-9xK/FHFmzKGanB6BdoSZOzXk8vF0OFVQSQ4PAsIrzAzLuXHryO317qy8dcHVpgxYeuZq2noI0My9z1DvVDi/9w==
 
 "@capacitor/status-bar@^8.0.1":
-  version "8.0.4"
-  resolved "https://registry.yarnpkg.com/@capacitor/status-bar/-/status-bar-8.0.4.tgz#ce93e52c2feba9ef218c7bd3e839aa447c183269"
-  integrity sha512-ZMzBUyHBzwDUxcHadEhvOvmoPmMQGMZgaMRJu8ohELeI6IaxoVH9ZhdF/OHnY3/yykv3Glev8Tnbh4aZY/0B0w==
+  version "8.0.6"
+  resolved "https://registry.yarnpkg.com/@capacitor/status-bar/-/status-bar-8.0.6.tgz#caf1be85d8f07756ddb5cf4698f29c767706355b"
+  integrity sha512-o3DIvCAwwcxgA5Snz89ku/obkxbD5upcSfExv2WKevEdFLRq13ewmgXjsQz7yeAkUgHjAvnROfjSmVaO/I+EKQ==
 
 "@colors/colors@1.5.0":
   version "1.5.0"
